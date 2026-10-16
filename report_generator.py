@@ -1,5 +1,5 @@
 # Automated Sales Report Generator
-# Author: [BenDTA]
+# Author: Nguyen Vu Truong Phuc
 # Description: Auto-generates a PDF report from Superstore data
 
 import pandas as pd
